@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ganjesokhan</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <!-- هدر -->
+    <header>
+      <nav class="navbar" aria-label="breadcrumb">
+        <h2 class="logo">گنج سخن</h2>
+        <ul class="menu">
+          <li><a href="#posts">مقالات</a></li>
+          <li><a href="#poets">شاعران</a></li>
+          <li><a href="">گالری</a></li>
+          <li><a href="#footer-about">درباره ما</a></li>
+        </ul>
+      </nav>
+      <section class="hero">
+        <div class="hero-box">
+          <h1 class="hero-title">به گنج سخن خوش آمدید</h1>
+
+          <p class="hero-quote">
+            «سخن چون برابر شود با خرد، روان سراینده رامش برد»
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#posts">مطالعه مقالات</a>
+            <a href="#poets">آشنایی با شاعران</a>
+          </div>
+        </div>
+
+        <div class="wave">
+          <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path
+              fill="#f7f3ea"
+              d="M0,192L60,181.3C120,171,240,149,360,154.7C480,160,600,192,720,202.7C840,213,960,203,1080,181.3C1200,160,1320,128,1380,112L1440,96L1440,320L0,320Z"
+            ></path>
+          </svg>
+        </div>
+      </section>
+    </header>
+    <main>
+      <!-- معرفی وبلاگ -->
+      <section class="about">
+        <h2>درباره وبلاگ</h2>
+      </section>
+
+      <!-- آخرین مطالب -->
+      <section id="posts" class="posts">
+        <h2>آخرین مطالب</h2>
+
+        <article class="card">
+          <img src="./images/molavi_psychology.png" alt="molavi_psychology" />
+          <h3>«مولانا و روانشناسی امروزی»</h3>
+          <a href="./html/bolg.html">ادامه مطلب</a>
+        </article>
+
+        <article class="card">
+          <img src="./images/saadi-blog1.jpg" alt="saadi-love" />
+          <h3>«سعدی و معماری احساسات انسانی»</h3>
+          <a href="./html/blog-sadi.html">ادامه مطلب</a>
+        </article>
+
+        <article class="card">
+          <img src="./images/hafez-blog.png" alt="حافظ و حوادث زمان" />
+          <h3>«بررسی حوادث اجتماعی و تاریخی قرن هشتم از دیدگاه حافظ»</h3>
+          <a href="./html/hafez-blog.html">ادامه مطلب</a>
+        </article>
+      </section>
+
+      <!-- شاعران -->
+      <section class="poets" id="poets">
+        <h2>شاعران بزرگ ایران</h2>
+
+        <div class="poet" onclick="openPoet('hafez')">
+          <img src="./images/hafez.jpg" alt="hafez" />
+          <h3>حافظ</h3>
+        </div>
+
+        <div class="poet" onclick="openPoet('saadi')">
+          <img src="./images/saadi.jpg" alt="saadi" />
+          <h3>سعدی</h3>
+        </div>
+
+        <div class="poet" onclick="openPoet('ferdosi')">
+          <img src="./images/ferdosi.jpg" alt="ferdosi" />
+          <h3>فردوسی</h3>
+        </div>
+
+        <div class="poet" onclick="openPoet('molavi')">
+          <img src="./images/molavi.jpg" alt="molavi" />
+          <h3>مولانا</h3>
+        </div>
+      </section>
+
+      <!-- نقل قول -->
+      <section class="quote">
+        <h2>سخن ماندگار</h2>
+        <div class="quote-card">
+          <p class="quote-text active">
+            «حجاب چهره جان می‌شود غبار تنم <br />خوشا دمی که از آن چهره پرده
+            برفکنم»
+          </p>
+          <p class="quote-text">
+            «هر که آمد به جهان نقشِ خرابی دارد<br />در خرابات بگویید که هشیار
+            کجاست»
+          </p>
+          <p class="quote-text">
+            «ای بس که نباشیم و جهان خواهد بود<br />نی نام ز ما و نی نشان خواهد
+            بود »
+          </p>
+          <p class="quote-text">
+            «بیا تا گل برافشانیم و می در ساغر اندازیم <br />فلک را سقف بشکافیم و
+            طرحی نو دراندازیم»
+          </p>
+          <p class="quote-text">
+            «ز هر خون دلی، سروی قد افراشت <br />که در باغ جهان، یاد تو بگذاشت»
+          </p>
+          <p class="quote-text">
+            «ای خوش آن روز که پرواز کنم تا بر دوست <br />به هوای سر کویش پر و
+            بالی بزنم»
+          </p>
+          <p class="quote-text">
+            «گنجِ قناعت، به ز دولتِ جهان <br />به که در این ره نریزد آبرو»
+          </p>
+          <p class="quote-text">
+            «به روزگارِ جوانی، خوش است آموختن <br />که به پیری، نتوان ساختن و
+            نتوان جستن»
+          </p>
+          <p class="quote-text">
+            «در ازل پرتو حسنت ز تجلی دم زد<br />
+            عشق پیدا شد و آتش به همه عالم زد»
+          </p>
+          <p class="quote-text">
+            «هرگز نمیرد آن‌که دلش زنده شد به عشق<br />
+            ثبت است بر جریده عالم دوام ما»
+          </p>
+          <p class="quote-text">
+            «عیب رندان مکن ای زاهد پاکیزه سرشت <br />که گناه دگران بر تو نخواهند
+            نوشت»
+          </p>
+
+          <div class="quote-author">— گنج سخن</div>
+        </div>
+      </section>
+
+      <!-- فرم -->
+      <section class="contact">
+        <h2>ارتباط با ما</h2>
+
+        <form class="form">
+          <input type="text" placeholder="نام" />
+          <input type="email" placeholder="ایمیل" />
+          <textarea rows="5" placeholder="پیام شما"></textarea>
+          <button type="submit">ارسال</button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer-about" id="footer-about">
+      <h3>درباره گنج سخن</h3>
+      <p>
+        گنج سخن خانه‌ای برای دوستداران ادبیات فارسی است؛ جایی برای مرور آثار
+        ماندگار شاعران و نویسندگان بزرگ ایران و کشف زیبایی‌های زبان پارسی.
+      </p>
+      <span class="footer-icon">✦</span>
+    </footer>
+    <script>
+      const quotes = document.querySelectorAll(".quote-text");
+      let index = 0;
+
+      setInterval(() => {
+        quotes[index].classList.remove("active");
+
+        index = (index + 1) % quotes.length;
+
+        quotes[index].classList.add("active");
+      }, 10000);
+    </script>
+    <div id="poetModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <h2 id="poetName"></h2>
+        <p id="poetBio"></p>
+      </div>
+    </div>
+    <script>
+      const modal = document.getElementById("poetModal");
+      const closeBtn = document.querySelector(".close");
+
+      const poetName = document.getElementById("poetName");
+      const poetBio = document.getElementById("poetBio");
+
+      // دیتای همه شاعرها
+      const poets = {
+        hafez: {
+          name: "حافظ شیرازی",
+          bio: "حافظ شیرازی (خواجه شمس‌الدین محمد حافظ شیرازی) از بزرگ‌ترین شاعران تاریخ ادبیات فارسی و یکی از اثرگذارترین چهره‌های شعر عرفانی جهان است. او در حدود سال ۷۲۷ هجری قمری (حدود ۱۳۲۵ میلادی) در شهر شیراز به دنیا آمد.دیوان حافظ شامل غزل‌هایی است که به دلیل عمق معنایی، موسیقی کلام و چندلایه بودن مفاهیم، هم در ادبیات فارسی و هم در فرهنگ عامه جایگاه ویژه‌ای دارد. اشعار او هم عاشقانه‌اند، هم عرفانی و هم اجتماعی؛ به همین دلیل آثارش برای طیف وسیعی از مخاطبان قابل فهم و جذاب است.از مهم‌ترین ویژگی‌های شعر حافظ می‌توان به ایجاز، ابهام هنری، نمادگرایی، و ترکیب عشق زمینی و عرفانی اشاره کرد. همین ویژگی‌ها باعث شده دیوان او قرن‌ها پس از مرگش همچنان مورد توجه پژوهشگران و مردم عادی باشد.",
+        },
+
+        saadi: {
+          name: "سعدی شیرازی",
+          bio: "سعدی شیرازی از بزرگ‌ترین شاعران ادبیات فارسی و از برجسته‌ترین چهره‌های اخلاق و حکمت در جهان است. او حدود سال ۶۰۶ هجری قمری (۱۲۰۹ میلادی) در شیراز به دنیا آمد. سعدی در طول زندگی خود سفرهای زیادی انجام داد و تجربه‌های اجتماعی و انسانی گسترده‌ای به دست آورد که بعدها در آثارش بازتاب یافت. مهم‌ترین آثار او «گلستان» و «بوستان» هستند که سرشار از پندهای اخلاقی، نگاه انسانی و حکمت عملی‌اند. سبک شعری سعدی بر پایه ساده‌نویسی، روانی کلام، ایجاز و بیان مستقیم مفاهیم اخلاقی است و همین ویژگی‌ها باعث شده آثارش هم برای خواص و هم برای عموم مردم قابل فهم و اثرگذار باشد.",
+        },
+
+        ferdosi: {
+          name: "فردوسی",
+          bio: "فردوسی توسی بزرگ‌ترین حماسه‌سرای ادبیات فارسی و خالق شاهنامه است. او حدود سال ۳۲۹ هجری قمری (۹۴۰ میلادی) در توس به دنیا آمد و بخش بزرگی از عمر خود را صرف سرودن شاهنامه کرد تا تاریخ، اسطوره‌ها و هویت فرهنگی ایران را زنده نگه دارد. شاهنامه روایتگر داستان‌های اسطوره‌ای، پهلوانی و تاریخی ایران است و مفاهیمی مانند شجاعت، عدالت، وفاداری و نبرد خیر و شر را بیان می‌کند. سبک شعری فردوسی بر پایه حماسه‌سرایی، زبان فاخر، روایت‌محور بودن و حفظ هویت ملی است و نقش بسیار مهمی در تثبیت زبان فارسی داشته است.",
+        },
+
+        molavi: {
+          name: "مولانا",
+          bio: "مولانا جلال‌الدین بلخی یکی از بزرگ‌ترین شاعران عرفانی جهان و از تأثیرگذارترین چهره‌های ادبیات فارسی است. او در سال ۶۰۴ هجری قمری (۱۲۰۷ میلادی) در بلخ به دنیا آمد و بیشتر عمر خود را در قونیه گذراند. آشنایی او با شمس تبریزی نقطه تحول فکری و روحی او بود و مسیر شعرش را به‌کلی تغییر داد. آثار مهم او «مثنوی معنوی» و «دیوان شمس» هستند که سرشار از مفاهیم عشق الهی، سلوک معنوی و جستجوی حقیقت‌اند. سبک شعری مولانا بر پایه عرفان عاشقانه، نمادگرایی، حرکت و تحول درونی انسان شکل گرفته و تأثیر او فراتر از ادبیات فارسی، در ادبیات و عرفان جهانی نیز گسترده است.",
+        },
+      };
+
+      // باز کردن مودال
+      function openPoet(key) {
+        poetName.textContent = poets[key].name;
+        poetBio.textContent = poets[key].bio;
+
+        modal.style.display = "flex";
+      }
+
+      // بستن مودال
+      closeBtn.onclick = () => {
+        modal.style.display = "none";
+      };
+
+      // کلیک بیرون از باکس
+      window.onclick = (e) => {
+        if (e.target === modal) {
+          modal.style.display = "none";
+        }
+      };
+    </script>
+  </body>
+</html>
